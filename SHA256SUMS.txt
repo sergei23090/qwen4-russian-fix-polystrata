@@ -1,0 +1,2 @@
+8c8ee987d62f9cd7fe88027623b011d338ce5519b70e8939dc35922c5b9d3958  strata-poly.exe
+df0d67c627ebfead2dc18d690a846f847cadb3bed8f97ddac1b33ebc71689837  strata-poly-windows-x64-v0.1.66-sm89-sm120.zip
