@@ -4,6 +4,12 @@ Prebuilt `strata-poly.exe` (PolyStrata engine, version 0.1.66) compiled for both
 
 This repository only carries the compiled engine build and its build information. The engine source and this build are MIT-licensed — see [LICENSE](LICENSE).
 
+## Links
+
+- Model (GGUF): [sergei23090/Qwen4-35B-A3B-UD-Q4_K_XL-Russian-Fix-GGUF](https://huggingface.co/sergei23090/Qwen4-35B-A3B-UD-Q4_K_XL-Russian-Fix-GGUF)
+- PolyStrata (upstream engine): [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)
+- This prebuilt engine: [sergei23090/qwen4-russian-fix-polystrata](https://github.com/sergei23090/qwen4-russian-fix-polystrata) — [release v0.1.66-sm89-sm120](https://github.com/sergei23090/qwen4-russian-fix-polystrata/releases/tag/v0.1.66-sm89-sm120)
+
 ## Download
 
 The 190 MB executable is attached to [Releases](../../releases) as a zip archive (GitHub does not allow files over 100 MB in a normal git repository):
